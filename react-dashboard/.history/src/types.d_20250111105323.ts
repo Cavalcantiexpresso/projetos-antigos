@@ -1,0 +1,1 @@
+type SalesDataType = { name: string; sales: number };
